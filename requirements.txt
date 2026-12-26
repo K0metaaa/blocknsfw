@@ -1,2 +1,0 @@
-aiogram==3.34.0
-nudenet==3.4.2
